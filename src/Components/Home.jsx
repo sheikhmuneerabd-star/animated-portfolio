@@ -45,11 +45,13 @@ function Home() {
                 delaySpeed={800}
               />
             </h2>
-            <button className='bg-cyan-500 mt-5 px-3 py-2 rounded-lg text-xl border-black border-2 hover:border-cyan-500 hover:border-2 hover:bg-black'>HERE ME</button>
+            <a href="#contact">
+              <button className='bg-cyan-500 mt-5 px-3 py-2 rounded-lg text-xl border-black border-2 hover:border-cyan-500 hover:border-2 hover:bg-black transition-all duration-300'>HIRE ME</button>
+            </a>
           </div>
         </div>
         <div className="md:w-[50%] w-[100%] flex justify-center items-center h-[100vh]">
-          <img className='manImage w-[60%] filter drop-shadow-[0_0_25px_rgba(50,210,248,0.7)]' src={man} alt="" />
+          <img className='manImage w-[60%] filter drop-shadow-[0_0_25px_rgba(50,210,248,0.7)]' src={man} alt="M.Muneer Hussain - Web Developer" loading="lazy" />
         </div>
     </div>
   )
