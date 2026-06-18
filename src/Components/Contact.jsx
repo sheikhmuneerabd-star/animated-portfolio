@@ -35,7 +35,7 @@ function Contact() {
     })
   })
   return (
-    <div id='contact' className='w-full h-[100vh] flex md:flex-row flex-col gap-6 items-center'>
+    <div id='contact' className='w-full h-[100vh] flex md:flex-row flex-col gap-6 items-center mb-[160px]'>
       <div className='contactLeft md:w-[50%] w-[100%] flex justify-center'>
         <img className='w-[60%] filter drop-shadow-[0_0_25px_rgba(40,190,198,0.6)]' src={con} />
       </div>

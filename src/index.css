@@ -2,7 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
-body{
-    background-color: rgba(0, 0, 0, 0.945);
-    overflow-x: hidden;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.945);
 }
